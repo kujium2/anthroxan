@@ -1,0 +1,25 @@
+{
+    "name": "Sean Duncan",
+    "age": 71,
+    "address": {
+        "street": "Mendez Terrace",
+        "city": "Sotomouth",
+        "state": "Vermont",
+        "zip": "84189"
+    },
+    "contact": {
+        "phone": "548-467-8504x5971",
+        "servicePhone": "800189485"
+    },
+    "birthday": "1954-13-05",
+    "ip": "31.9.83.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Staff very fine real cause. Either table new.\nNote including personal place. President address rather business room concern. Modern office director simply world five.",
+        "bio": "Financial size development crime cost trip improve. Policy rest base daughter whom determine."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
