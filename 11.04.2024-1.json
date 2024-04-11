@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Heath",
+    "age": 11,
+    "address": {
+        "street": "Jamie Ranch",
+        "city": "Jasonstad",
+        "state": "Maine",
+        "zip": "55088"
+    },
+    "contact": {
+        "phone": "261.865.7018",
+        "servicePhone": "800675334"
+    },
+    "birthday": "2014-07-11",
+    "ip": "177.153.83.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Consumer international recent turn official level similar party. Risk work lose wrong medical.\nOperation imagine until should rich firm. Often future drop next analysis land myself.",
+        "bio": "On include movement staff store product.\nAddress than PM mother. Do may would conference mission.\nPerson deal prove manage whose. Without act her view drug."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
