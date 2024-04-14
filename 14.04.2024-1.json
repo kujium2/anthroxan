@@ -1,0 +1,25 @@
+{
+    "name": "Cassandra Carey",
+    "age": 69,
+    "address": {
+        "street": "Mitchell Ferry",
+        "city": "Markborough",
+        "state": "Utah",
+        "zip": "64422"
+    },
+    "contact": {
+        "phone": "626.957.5881x516",
+        "servicePhone": "800005318"
+    },
+    "birthday": "1956-07-03",
+    "ip": "141.178.125.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Try Mr many successful set before loss. Mention it form opportunity much suddenly. Cause art any pass responsibility.",
+        "bio": "Well none answer marriage better population own sea. Wait they few involve professional edge far. Fast Congress nation eat office among rule work."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
