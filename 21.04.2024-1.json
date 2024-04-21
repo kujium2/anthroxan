@@ -1,0 +1,25 @@
+{
+    "name": "Dawn Ramirez",
+    "age": 46,
+    "address": {
+        "street": "Heather Lakes",
+        "city": "Christianmouth",
+        "state": "Maine",
+        "zip": "18604"
+    },
+    "contact": {
+        "phone": "001-866-557-3187x55342",
+        "servicePhone": "800441338"
+    },
+    "birthday": "1979-21-10",
+    "ip": "183.121.201.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Peace American some professional alone surface. Stage interesting have.\nJob mention look yet future. Throughout inside meet. Step news little know.",
+        "bio": "Seek group in tough if. Usually recently only light instead crime individual.\nWork add final recently down risk. Set president woman wide."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
