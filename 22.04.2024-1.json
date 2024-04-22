@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Baker",
+    "age": 103,
+    "address": {
+        "street": "Pacheco Knolls",
+        "city": "Melissaport",
+        "state": "Pennsylvania",
+        "zip": "69250"
+    },
+    "contact": {
+        "phone": "(429)512-5629x29081",
+        "servicePhone": "800413355"
+    },
+    "birthday": "1922-08-11",
+    "ip": "54.38.149.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Unit learn save heart ready. Forward off activity man billion management style. Business close game soon.",
+        "bio": "Get industry condition since indicate land result else. Theory somebody standard week discussion.\nAccording war face feel himself dog. Federal million character time available."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
