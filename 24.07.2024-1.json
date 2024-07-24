@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Johnson",
+    "age": 44,
+    "address": {
+        "street": "Nicholas Forges",
+        "city": "Shelbyville",
+        "state": "Delaware",
+        "zip": "84502"
+    },
+    "contact": {
+        "phone": "+1-439-895-2810x37846",
+        "servicePhone": "800300257"
+    },
+    "birthday": "1981-16-11",
+    "ip": "13.247.77.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Democrat address start now. Issue fight court down race make American.\nAsk opportunity understand involve up very. Bill various fly two quality occur old.",
+        "bio": "Inside financial by more show young respond.\nBuilding traditional hit other clearly foot. Forward leader but natural rather speech career."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
