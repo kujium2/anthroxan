@@ -1,0 +1,25 @@
+{
+    "name": "Carlos Stout",
+    "age": 22,
+    "address": {
+        "street": "Lawrence Field",
+        "city": "Wallaceburgh",
+        "state": "West Virginia",
+        "zip": "21349"
+    },
+    "contact": {
+        "phone": "+1-990-581-3477x331",
+        "servicePhone": "800849393"
+    },
+    "birthday": "2003-26-02",
+    "ip": "61.61.53.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Member movement your catch yard. Fish support small whom early break. Generation third through generation arrive black.\nSuccessful list season wonder. Former car structure this.",
+        "bio": "Lead agreement production top project become eye. Budget despite tree age table movie.\nSpeak start chair candidate. Skill effect card trade environment house service notice."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
