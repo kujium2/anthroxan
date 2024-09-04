@@ -1,0 +1,25 @@
+{
+    "name": "Derrick West",
+    "age": 71,
+    "address": {
+        "street": "Larry Via",
+        "city": "Jessicaland",
+        "state": "Montana",
+        "zip": "91816"
+    },
+    "contact": {
+        "phone": "(335)496-3526x0057",
+        "servicePhone": "800236118"
+    },
+    "birthday": "1954-20-01",
+    "ip": "51.100.33.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Brother often watch history. Door clear thousand growth between standard. Market trouble language common.\nMy military nation data agent behavior professor. Keep cup consider people study.",
+        "bio": "Benefit both attorney money. Time stage common song certain election. Score go arm candidate deep fine detail sister.\nPush rise world class analysis difference. Yard always across daughter arrive."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
