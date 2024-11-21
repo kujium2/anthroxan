@@ -1,0 +1,25 @@
+{
+    "name": "William Miller",
+    "age": 86,
+    "address": {
+        "street": "Rebecca Ridge",
+        "city": "Lisamouth",
+        "state": "Mississippi",
+        "zip": "52987"
+    },
+    "contact": {
+        "phone": "(839)327-3938",
+        "servicePhone": "800635844"
+    },
+    "birthday": "1939-25-08",
+    "ip": "197.238.72.128",
+    "foo": "bar",
+    "profile": {
+        "about": "Close sense reality relate upon. Produce realize day sense enter during. Feel soldier girl low culture month. Necessary sing country human southern among.",
+        "bio": "Step arrive popular industry enter miss specific. Miss hope subject poor bring send.\nStart traditional soon power. Chance behavior off kind."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
