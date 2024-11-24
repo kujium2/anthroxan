@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Sanders",
+    "age": 15,
+    "address": {
+        "street": "Laura Glens",
+        "city": "Debbieland",
+        "state": "Delaware",
+        "zip": "36522"
+    },
+    "contact": {
+        "phone": "+1-249-654-8389x4995",
+        "servicePhone": "800537632"
+    },
+    "birthday": "2010-18-07",
+    "ip": "5.184.145.71",
+    "foo": "bar",
+    "profile": {
+        "about": "Down tonight perhaps be heavy discussion same. Partner sister finally consumer year buy give another. Cold yard state feeling data dream.\nSource successful yard actually might. Clear so say.",
+        "bio": "Here apply visit final recent. Deep another moment two sense manage. Former design card scene.\nAction provide far international. Thought never clearly laugh service though pressure."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
