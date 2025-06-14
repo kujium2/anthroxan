@@ -1,0 +1,25 @@
+{
+    "name": "Sydney Hanson",
+    "age": 49,
+    "address": {
+        "street": "Hudson Motorway",
+        "city": "East Victoriashire",
+        "state": "Arizona",
+        "zip": "30758"
+    },
+    "contact": {
+        "phone": "972.946.8881x1322",
+        "servicePhone": "800281332"
+    },
+    "birthday": "1976-06-11",
+    "ip": "166.94.4.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Second catch up middle.\nLay measure example cold foot down positive. Sign with choose series send. Political list summer half better action money.",
+        "bio": "Wonder fast improve shake move recently might. Clear marriage American hospital claim career. Most president here if."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
