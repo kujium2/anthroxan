@@ -1,0 +1,25 @@
+{
+    "name": "Karen Shaw",
+    "age": 17,
+    "address": {
+        "street": "Wu Rapid",
+        "city": "Elizabethton",
+        "state": "New York",
+        "zip": "33819"
+    },
+    "contact": {
+        "phone": "001-562-955-2671x619",
+        "servicePhone": "800811960"
+    },
+    "birthday": "2008-15-04",
+    "ip": "44.94.139.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Value job away than some. School special responsibility hand blue environmental executive. History rock attention.\nYeah long person end news not second soldier. Need care citizen professor newspaper.",
+        "bio": "Either point coach could own.\nBreak fly top officer green key kitchen course. Visit alone deep newspaper month measure. Way idea report product gas."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
