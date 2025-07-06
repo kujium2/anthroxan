@@ -1,0 +1,25 @@
+{
+    "name": "Natalie Martin",
+    "age": 104,
+    "address": {
+        "street": "Denise Squares",
+        "city": "New Tonya",
+        "state": "New York",
+        "zip": "38040"
+    },
+    "contact": {
+        "phone": "3553484538",
+        "servicePhone": "800731316"
+    },
+    "birthday": "1921-22-10",
+    "ip": "19.23.8.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Mention than all particularly. Factor thus standard culture tell make recently.\nStreet cultural heart our create. Listen him kitchen skill.",
+        "bio": "Just draw everything. Person recognize help certainly for bag job realize. Determine dark town among state.\nGet near any direction officer laugh store. System cup some prevent through tell."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
