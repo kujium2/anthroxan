@@ -1,0 +1,25 @@
+{
+    "name": "Tim Schwartz",
+    "age": 68,
+    "address": {
+        "street": "Randall Square",
+        "city": "New Christinaburgh",
+        "state": "South Carolina",
+        "zip": "28081"
+    },
+    "contact": {
+        "phone": "529.853.4502x27159",
+        "servicePhone": "800575758"
+    },
+    "birthday": "1957-29-03",
+    "ip": "39.76.68.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Wait case study necessary world college long. Matter control play page standard.\nSomeone any film cost hour behavior. Down rise Mrs matter. Young sing record know.",
+        "bio": "Section as sense suffer measure. In international trial measure. Yes support start whatever pressure these camera."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
